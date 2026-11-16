@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T01:29:12Z",
+  "generated_at": "2026-11-16T01:38:05Z",
   "card_count": 158,
   "parallel_count": 36,
   "sealed_count": 17,
@@ -102,16 +102,16 @@
   ],
   "upcoming_catalysts": [
     {
-      "date": "2026-11-15",
-      "days_out": 6,
-      "sport": "Basketball",
-      "kind": "season",
-      "title": "College Basketball Top-25 Matchups",
-      "expected_move": "+5% to +20%"
+      "date": "2026-12-11",
+      "days_out": 25,
+      "sport": "Football",
+      "kind": "award",
+      "title": "Heisman Trophy Ceremony",
+      "expected_move": "+10% to +40%"
     },
     {
       "date": "2026-12-04",
-      "days_out": 25,
+      "days_out": 18,
       "sport": "Football",
       "kind": "release",
       "title": "2026 Panini National Treasures Football",
