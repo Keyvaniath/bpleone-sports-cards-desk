@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:11:45Z",
+  "generated_at": "2026-12-07T03:03:26Z",
   "card_count": 158,
   "parallel_count": 36,
   "sealed_count": 17,
@@ -103,19 +103,11 @@
   "upcoming_catalysts": [
     {
       "date": "2026-12-11",
-      "days_out": 11,
+      "days_out": 4,
       "sport": "Football",
       "kind": "award",
       "title": "Heisman Trophy Ceremony",
       "expected_move": "+10% to +40%"
-    },
-    {
-      "date": "2026-12-04",
-      "days_out": 4,
-      "sport": "Football",
-      "kind": "release",
-      "title": "2026 Panini National Treasures Football",
-      "expected_move": "+15% to +30% (when announced)"
     }
   ]
 }
